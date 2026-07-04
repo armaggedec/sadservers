@@ -14,3 +14,4 @@
 | Папка | Задача |
 |---|---|
 | [saint-john](saint-john/Solution.md) | Найти и остановить процесс, забивающий лог-файл `/var/log/bad.log` |
+| [saskatoon](saskatoon/Solution.md) | Найти в логе веб-сервера IP-адрес с наибольшим числом запросов |
